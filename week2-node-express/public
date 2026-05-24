@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Week 2 API</title>
+</head>
+<body>
+    <h1>Welcome to My Week 2 API!</h1>
+    <p>The static page is working perfectly at the root route.</p>
+</body>
+</html>
